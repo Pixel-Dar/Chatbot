@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Chatbot 🤖</title>
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+    <div class="mascot" aria-label="Cute chatbot mascot">
+    <div class="mascot-face">
+        <span class="mascot-eyes">•ᴗ•</span>
+        <span class="mascot-cheeks">● ●</span>
+    </div>
+</div>
+
+<h1>My Chatbot 🤖</h1>
+
+    <label for="name">What is your name?</label>
+    <input type="text" id="name">
+
+    <button id="startButton">Enter</button>
+
+    <p id="warning"></p>
+
+    
+<div id="chat" hidden>
+    <div class="chat-layout">
+
+        <aside class="mascot-side">
+            <div class="mascot" aria-label="Cute robot mascot">
+                <div class="robot-antenna"></div>
+
+                <div class="robot-head">
+                    <div class="robot-eyes">
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <div class="robot-mouth"></div>
+                </div>
+
+                <div class="robot-body">
+                    <div class="robot-light"></div>
+                </div>
+            </div>
+            <p class="mascot-caption">Your chat buddy ✨</p>
+        </aside>
+
+        <div class="chat-content">
+
+        <p id="greeting"></p>
+        <p>Welcome to my very first chatbot!🤖</p>
+
+        <p>What do you want me to do? ✨৻(  •̀ ᗜ •́  ৻) (Options: 'greet', 'test', 'exit'):</p>
+
+        <input type="text" id="choice">
+        <button id="goButton">Let's go!</button>
+
+        
+            <div id="response"></div>
+        </div>
+    </div>
+</div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
